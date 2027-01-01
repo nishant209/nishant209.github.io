@@ -444,16 +444,32 @@
 }
 
         /* Merged Tech-Editorial Finish + Warm Ivory Background */
+      html {
+    background-color: #f3f1ea;
+    min-height: 100%;
+  }
+
+    html {
+    background-color: #f3f1ea;
+    min-height: 100%;
+  }
+
   body {
-    background:
+    min-height: 100vh;
+    background-color: #f3f1ea;
+    background-image:
       radial-gradient(circle at 50% 0%, rgba(15, 118, 110, 0.16), transparent 58%),
       radial-gradient(circle at 85% 22%, rgba(2, 132, 199, 0.08), transparent 45%),
       linear-gradient(180deg, #eefaf7 0%, #f6f4ee 340px, #f3f1ea 100%);
+    background-repeat: no-repeat;
     color: #1e293b;
   }
 
-  .container {
+  .container,
+  main,
+  footer {
     position: relative;
+    background-color: transparent !important;
   }
 
   h1 {
@@ -529,6 +545,7 @@
   .btn-secondary:hover {
     transform: translateY(-1px);
   }
+
 
 
   
