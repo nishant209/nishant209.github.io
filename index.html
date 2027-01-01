@@ -424,14 +424,7 @@
     margin: 0.35rem 0 !important;
     box-sizing: border-box;
   }
-  /* Subtle Editorial Color Accents */
-.btn-primary {
-  background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%) !important;
-  border: 1px solid #0f766e !important;
-  color: #ffffff !important;
-  box-shadow: 0 6px 18px rgba(15, 118, 110, 0.16);
-}
-
+  
 .btn-secondary {
   background-color: #f0fdfa !important;
   border: 1px solid #99f6e4 !important;
@@ -449,6 +442,94 @@
     border-radius: 10px !important;
   }
 }
+
+        /* Merged Tech-Editorial Finish + Warm Ivory Background */
+  body {
+    background:
+      radial-gradient(circle at 50% 0%, rgba(15, 118, 110, 0.16), transparent 58%),
+      radial-gradient(circle at 85% 22%, rgba(2, 132, 199, 0.08), transparent 45%),
+      linear-gradient(180deg, #eefaf7 0%, #f6f4ee 340px, #f3f1ea 100%);
+    color: #1e293b;
+  }
+
+  .container {
+    position: relative;
+  }
+
+  h1 {
+    letter-spacing: -0.025em;
+    color: #0f172a;
+  }
+
+  .headline {
+    color: #0f766e;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  h2 {
+    display: inline-block;
+    color: #0f172a;
+    border-bottom: 3px solid #5eead4;
+    padding-bottom: 0.22rem;
+    margin-top: 2rem;
+  }
+
+  a {
+    color: #0f766e;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(15, 118, 110, 0.32);
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+
+  a:hover {
+    color: #0284c7;
+    border-bottom-color: #0284c7;
+  }
+
+  .profile-avatar {
+    box-shadow: 0 12px 28px rgba(15, 118, 110, 0.18);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .profile-avatar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(15, 118, 110, 0.24);
+  }
+
+  img[src="banner.png"] {
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(15, 118, 110, 0.14);
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    border-bottom: none !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #0f766e 0%, #0284c7 100%) !important;
+    border: 1px solid #0f766e !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 20px rgba(15, 118, 110, 0.22);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.04);
+  }
+
+  .btn-secondary {
+    background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%) !important;
+    border: 1px solid #fcd34d !important;
+    color: #92400e !important;
+  }
+
+  .btn-secondary:hover {
+    transform: translateY(-1px);
+  }
+
 
   
    /* Polished Tech-Editorial Finish */
