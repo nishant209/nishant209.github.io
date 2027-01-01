@@ -1,0 +1,12 @@
+{
+  "name": "Nishant Kumar — Portfolio",
+  "short_name": "Nishant.dev",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f1ea",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "profile.jpeg", "sizes": "192x192", "type": "image/jpeg" },
+    { "src": "profile.jpeg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}
