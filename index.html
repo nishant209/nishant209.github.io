@@ -450,45 +450,93 @@
   }
 }
 
-  /* Subtle Colorful Editorial Touch (layout same) */
+  
+   /* Polished Tech-Editorial Finish */
   body {
-    background: linear-gradient(180deg, #f0fdfa 0%, #f8fafc 260px, #ffffff 100%);
+    background:
+      radial-gradient(circle at top center, rgba(15, 118, 110, 0.12), transparent 55%),
+      linear-gradient(180deg, #f0fdfa 0%, #f8fafc 320px, #ffffff 100%);
+    color: #1e293b;
   }
 
-  h1, h2, h3 {
+  .container {
+    position: relative;
+  }
+
+  h1 {
+    letter-spacing: -0.025em;
     color: #0f172a;
   }
 
   .headline {
     color: #0f766e;
     font-weight: 600;
-  }
-
-  a {
-    color: #0d9488;
-  }
-
-  a:hover {
-    color: #0f766e;
+    letter-spacing: 0.01em;
   }
 
   h2 {
     display: inline-block;
-    border-bottom: 3px solid #99f6e4;
-    padding-bottom: 0.2rem;
+    color: #0f172a;
+    border-bottom: 3px solid #5eead4;
+    padding-bottom: 0.22rem;
+    margin-top: 2rem;
+  }
+
+  a {
+    color: #0f766e;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(15, 118, 110, 0.32);
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+
+  a:hover {
+    color: #0284c7;
+    border-bottom-color: #0284c7;
+  }
+
+  .profile-avatar {
+    box-shadow: 0 12px 28px rgba(15, 118, 110, 0.18);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .profile-avatar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(15, 118, 110, 0.24);
+  }
+
+  img[src="banner.png"] {
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(15, 118, 110, 0.14);
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    border-bottom: none !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
   }
 
   .btn-primary {
     background: linear-gradient(135deg, #0f766e 0%, #0284c7 100%) !important;
-    border: none !important;
     color: #ffffff !important;
+    box-shadow: 0 8px 20px rgba(15, 118, 110, 0.22);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.04);
   }
 
   .btn-secondary {
-    background-color: #fffbeb !important;
+    background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%) !important;
     border: 1px solid #fcd34d !important;
     color: #92400e !important;
   }
+
+  .btn-secondary:hover {
+    transform: translateY(-1px);
+  }
+
+    
 </style>
 </head>
 <body>
