@@ -1,4 +1,4 @@
-const CACHE = "nishant-portfolio-v1";
+const CACHE = "nishant-portfolio-v2";
 const ASSETS = ["/", "/index.html", "/profile.jpeg"];
 
 self.addEventListener("install", (e) => {
