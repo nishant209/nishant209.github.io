@@ -709,6 +709,84 @@
     padding: 0.5rem 0.45rem;
   }
 }
+        /* Mobile 390px Overflow Guard + Table Styling */
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 0.9rem;
+  }
+
+  .metrics-table {
+    width: 100%;
+    min-width: 540px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    color: #1e293b;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .metrics-table .col-metric { width: 32%; }
+  .metrics-table .col-num    { width: 20%; }
+  .metrics-table .col-delta  { width: 28%; }
+
+  .metrics-table th,
+  .metrics-table td {
+    padding: 0.6rem 0.65rem;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.1);
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  .metrics-table th:first-child,
+  .metrics-table td:first-child {
+    text-align: left;
+    white-space: normal;
+  }
+
+  .metrics-table th:nth-child(2),
+  .metrics-table td:nth-child(2),
+  .metrics-table th:nth-child(3),
+  .metrics-table td:nth-child(3),
+  .metrics-table th:nth-child(4),
+  .metrics-table td:nth-child(4) {
+    text-align: center;
+  }
+
+  .metrics-table thead th {
+    color: #0f172a;
+    font-weight: 600;
+    background: rgba(15, 118, 110, 0.06);
+    border-bottom: 1.5px solid rgba(15, 118, 110, 0.3);
+  }
+
+  .metrics-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  @media (max-width: 390px) {
+    .project-card {
+      padding: 0.95rem 0.9rem;
+    }
+
+    .metrics-table {
+      min-width: 480px;
+      font-size: 0.84rem;
+    }
+
+    .metrics-table th,
+    .metrics-table td {
+      padding: 0.5rem 0.45rem;
+    }
+  }
+
 
     </style>
 </head>
