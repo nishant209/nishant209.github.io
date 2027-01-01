@@ -4,6 +4,34 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nishant Kumar | Embedded Systems, VLSI & Edge AI</title>
+  /* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+  body {
+    padding: 1.25rem !important;
+  }
+
+  h1 {
+    font-size: 2rem !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Buttons ko mobile par neat stack ya full-width banane ke liye */
+  .btn-primary,
+  .btn-secondary {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    margin: 0.35rem 0 !important;
+    box-sizing: border-box;
+  }
+
+  /* Hero banner ko mobile par compact rakhne ke liye */
+  img[src="banner.png"] {
+    max-height: 200px !important;
+    border-radius: 10px !important;
+  }
+}
+
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -645,6 +673,10 @@
           <a href="https://github.com/nishant209" target="_blank" class="btn-secondary">GitHub</a>
           <a href="https://www.linkedin.com/in/nishantkumar-cse" target="_blank" class="btn-secondary">LinkedIn</a>
         </div>
+        <div style="margin-top: 2rem;">
+  <img src="banner.png" alt="Embedded Systems and VLSI Hardware Banner" style="width: 100%; max-height: 360px; object-fit: cover; border-radius: 12px; border: 1px solid #e5e7eb; display: block;">
+</div>
+
         <div class="contact-email-text">Direct email: nishant6201@gmail.com</div>
       </div>
     </section>
