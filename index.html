@@ -781,6 +781,31 @@
     }
   }
 
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .metrics-table {
+    width: 100%;
+    min-width: 560px !important;
+    table-layout: auto !important;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .metrics-table th,
+  .metrics-table td {
+    padding: 0.65rem 0.9rem !important;
+    white-space: nowrap !important;
+    text-align: center;
+  }
+
+  .metrics-table th:first-child,
+  .metrics-table td:first-child {
+    text-align: left;
+  }
 
     </style>
 </head>
@@ -1064,44 +1089,39 @@
     Evaluated post-training quantization and calibration with PyTorch and ONNX Runtime to shrink edge memory footprint and improve inference latency.
   </p>
 
-        <div class="table-wrap">
-  <table class="metrics-table">
-    <colgroup>
-      <col class="col-metric" />
-      <col class="col-num" />
-      <col class="col-num" />
-      <col class="col-delta" />
-    </colgroup>
-    <thead>
-      <tr>
-        <th scope="col">Metric</th>
-        <th scope="col">FP32 Baseline</th>
-        <th scope="col">INT8 Dynamic (Linear)</th>
-        <th scope="col">Delta</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Model Size</td>
-        <td>44.66 MB</td>
-        <td>43.20 MB</td>
-        <td>-3.27% (-1.46 MB)</td>
-      </tr>
-      <tr>
-        <td>Avg. Latency (CPU, 50 runs)</td>
-        <td>77.43 ms</td>
-        <td>77.17 ms</td>
-        <td>-0.34% (-0.26 ms)</td>
-      </tr>
-      <tr>
-        <td>Accuracy / F1</td>
-        <td>Not yet evaluated</td>
-        <td>Not yet evaluated</td>
-        <td>Phase 2 (static Conv2d)</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+              <div class="table-wrap">
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>FP32 Baseline</th>
+              <th>INT8 Dynamic</th>
+              <th>Delta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Model Size</td>
+              <td>44.66 MB</td>
+              <td>43.20 MB</td>
+              <td>-3.27% (-1.46 MB)</td>
+            </tr>
+            <tr>
+              <td>Avg. Latency (CPU)</td>
+              <td>77.43 ms</td>
+              <td>77.17 ms</td>
+              <td>-0.34% (-0.26 ms)</td>
+            </tr>
+            <tr>
+              <td>Accuracy / F1</td>
+              <td>Pending</td>
+              <td>Pending</td>
+              <td>Phase 2 (Conv2d)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
 
       <p class="meta-note">
         <strong>Observation:</strong> Dynamic INT8 targeted only the <code>Linear</code> layer in ResNet-18; full Conv2d compression via static calibration is planned next.
