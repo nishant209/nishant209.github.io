@@ -925,38 +925,42 @@
     Evaluated post-training quantization and calibration with PyTorch and ONNX Runtime to shrink edge memory footprint and improve inference latency.
   </p>
 
-  <div class="table-wrap">
-    <table class="metrics-table">
-      <thead>
-        <tr>
-          <th>Metric</th>
-          <th>FP32 Baseline</th>
-          <th>INT8 Quantized</th>
-          <th>Delta</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Model Size</td>
-          <td>Pending run</td>
-          <td>Pending run</td>
-          <td>Pending run</td>
-        </tr>
-        <tr>
-          <td>Avg. Latency</td>
-          <td>Pending run</td>
-          <td>Pending run</td>
-          <td>Pending run</td>
-        </tr>
-        <tr>
-          <td>Accuracy / F1</td>
-          <td>Pending run</td>
-          <td>Pending run</td>
-          <td>Pending run</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+        <div class="table-wrap">
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>FP32 Baseline</th>
+              <th>INT8 Dynamic (Linear)</th>
+              <th>Delta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Model Size</td>
+              <td>44.66 MB</td>
+              <td>43.20 MB</td>
+              <td>-3.27% (-1.46 MB)</td>
+            </tr>
+            <tr>
+              <td>Avg. Latency (CPU, 50 runs)</td>
+              <td>77.43 ms</td>
+              <td>77.17 ms</td>
+              <td>-0.34% (-0.26 ms)</td>
+            </tr>
+            <tr>
+              <td>Accuracy / F1</td>
+              <td>Not yet evaluated</td>
+              <td>Not yet evaluated</td>
+              <td>Phase 2 (static Conv2d)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="meta-note">
+        <strong>Observation:</strong> Dynamic INT8 targeted only the <code>Linear</code> layer in ResNet-18; full Conv2d compression via static calibration is planned next.
+      </p>
+
 
   <p class="meta-note">
     <strong>Stack:</strong> Python · PyTorch · ONNX Runtime · INT8 Calibration · <strong>Background:</strong> BE CSE, Chandigarh University (2020–2024, CGPA 6.91)
